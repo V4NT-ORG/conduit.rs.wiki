@@ -9,10 +9,12 @@ https://github.com/WhateverItWorks/Watchtower
 
 ### Deploy with Docker
 ```
-git clone https://github.com/WhateverItWorks/my-conduit-matrix-docker-compose.git matrix
+apt install git
+git clone https://github.com/WhateverItWorks/conduit.rs-reworked.git matrix
 cd matrix
 nano config.json
 nano docker-compose.yml
+docker-compose pull
 docker-compose up -d
 ```
 http://localhost:8448 (Matrix)

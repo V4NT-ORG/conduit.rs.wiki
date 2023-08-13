@@ -7,8 +7,7 @@
 https://github.com/WhateverItWorks/Watchtower
 ```
 
-### Deploy with Docker-Compose
-
+### Deploy with Docker
 ```
 git clone https://github.com/WhateverItWorks/my-conduit-matrix-docker-compose.git matrix
 cd matrix
